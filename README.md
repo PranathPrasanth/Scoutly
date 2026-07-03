@@ -1,114 +1,157 @@
 # Scoutly
 
-> **AI-Powered Lead Discovery & Qualification Platform**
+> **AI-Powered Lead Qualification & Validation Platform for Overseas Education Services**
 
-Scoutly is an intelligent lead discovery and validation platform designed to automate the process of finding, verifying, and qualifying high-quality leads from publicly available online sources.
+Scoutly is an AI-assisted Lead Qualification & Validation Platform designed to help overseas education consultancies identify genuine, high-quality student prospects while eliminating invalid, duplicate, and low-quality enquiries.
 
-Unlike traditional lead generation tools that prioritize quantity, Scoutly focuses on **quality**, helping businesses eliminate invalid, duplicate, and low-intent leads before they reach the sales pipeline.
-
-The first version of Scoutly is tailored for **Canada Education & Immigration** services, with a modular architecture that allows seamless expansion into additional industries such as Healthcare, Recruitment, Finance, and Real Estate.
+Instead of focusing solely on generating more leads, Scoutly intelligently validates, qualifies, and prioritizes incoming enquiries collected through digital marketing campaigns and approved lead acquisition channels. The platform reduces manual effort, improves operational efficiency, and helps protect the company's brand by ensuring that counsellors engage only with qualified candidates.
 
 ---
 
 ## 🚀 Features
 
-* 🔍 Automated lead discovery from public sources
-* ✅ Lead validation and quality assessment
-* 🧠 AI-powered lead qualification
-* 📊 Intelligent lead scoring
+* 🤖 AI-assisted lead qualification
+* ✅ Intelligent lead validation
+* 📊 Quality-based lead scoring
 * 🚫 Duplicate detection
-* 📧 Automated email delivery of qualified leads
+* 🧹 Data cleaning and normalization
+* 📧 Automated email notifications
 * 📁 Lead database management
-* 📈 Analytics and reporting dashboard
-* ⚙️ Configurable industry profiles (future)
+* 📈 Dashboard and analytics
+* 📄 Report generation
+* ⚙️ Modular architecture for future expansion
 
 ---
 
-## 🎯 Problem Statement
+# 🎯 Problem Statement
 
-Businesses spend countless hours manually searching for potential customers, only to discover that many collected leads are:
+Overseas education consultancies invest significant resources in digital marketing campaigns across platforms such as Facebook, Instagram, LinkedIn, Google, and other channels.
+
+While these campaigns generate a large number of enquiries, a substantial percentage of the submitted leads are:
 
 * Invalid
 * Duplicate
 * Incomplete
-* Outdated
 * Irrelevant
+* Unqualified
+* Low-intent prospects
 
-Scoutly automates this entire workflow by identifying and delivering only the most relevant, high-quality prospects, significantly reducing manual effort and improving lead conversion efficiency.
-
----
-
-## 💡 Solution
-
-Scoutly combines automation, data validation, and AI-driven qualification into a single intelligent pipeline.
-
-```
-Public Sources
-      │
-      ▼
-Lead Collection
-      │
-      ▼
-Data Cleaning
-      │
-      ▼
-Duplicate Removal
-      │
-      ▼
-Lead Validation
-      │
-      ▼
-AI Qualification
-      │
-      ▼
-Lead Scoring
-      │
-      ▼
-Qualified Leads Database
-      │
-      ▼
-Email Notifications
-```
+Manually filtering these enquiries consumes valuable time and often results in counsellors spending effort on candidates who have little or no chance of successfully pursuing overseas education.
 
 ---
 
-## 🏗 Architecture
+# 💡 Solution
 
+Scoutly automates the complete lead qualification workflow by collecting, validating, cleaning, scoring, and prioritizing incoming enquiries before they reach the counselling team.
+
+Only high-quality, verified leads are forwarded for further engagement.
+
+```text
+Digital Marketing Campaigns
+(Facebook • Instagram • LinkedIn • Google • QR Codes • Landing Pages)
+
+                         │
+                         ▼
+
+                 Lead Collection
+
+                         │
+                         ▼
+
+                Data Validation
+
+                         │
+                         ▼
+
+             Duplicate Detection
+
+                         │
+                         ▼
+
+              AI Qualification
+
+                         │
+                         ▼
+
+               Lead Scoring Engine
+
+                         │
+                         ▼
+
+          Qualified Leads Database
+
+                         │
+                         ▼
+
+      Dashboard + Email Notifications
 ```
+
+---
+
+# 🎯 Objectives
+
+## Primary Objectives
+
+* Reduce manual effort involved in lead screening.
+* Improve the efficiency and accuracy of the lead qualification process.
+* Deliver only high-quality leads to counsellors.
+* Minimize the risk of engaging with unsuitable or fraudulent enquiries.
+* Protect the company's brand reputation by improving the quality of candidate interactions.
+
+---
+
+# 🧠 Lead Qualification Parameters
+
+Scoutly evaluates each lead using multiple qualification factors, including:
+
+* Academic performance
+* English language proficiency (IELTS/TOEFL/PTE, etc.)
+* Financial capability
+* Intended country of study
+* Preferred institution
+* Chosen course
+* Career pathway relevance
+* Candidate age
+* Completeness of submitted information
+* Overall profile consistency
+
+Each lead is assigned a quality score that helps counsellors prioritize follow-up activities.
+
+---
+
+# 🏗 System Architecture
+
+```text
 Scoutly
 
-├── Collector
-├── Validator
-├── AI Qualifier
+├── Lead Collection Engine
+├── Validation Engine
+├── Duplicate Detection Engine
+├── AI Qualification Engine
 ├── Lead Scoring Engine
 ├── Database
 ├── Dashboard
 ├── Notification Service
-└── Industry Profiles
+└── Reporting Module
 ```
 
-The core engine is designed to remain independent of any specific industry, enabling future expansion without modifying the platform's architecture.
+The architecture is designed to be modular, making it easy to introduce new qualification rules, integrations, and business workflows as the platform evolves.
 
 ---
 
-## 📌 Current Focus
+# 📌 Current Scope
 
-### Canada Education & Immigration
+Version 1.0 focuses exclusively on **Overseas Education Services**.
 
-The initial release focuses on identifying prospective students and immigration applicants who have demonstrated genuine interest in services related to:
+The platform is designed to qualify candidates interested in studying abroad by evaluating their academic profile and overall suitability before they are assigned to education counsellors.
 
-* Study in Canada
-* Student Visa
-* Universities & Colleges
-* Scholarships
-* Higher Education
-* Immigration Consultation
+Future versions may support additional business domains through configurable qualification profiles without requiring changes to the core platform.
 
 ---
 
-## 🛣 Roadmap
+# 🛣 Roadmap
 
-### Phase 1
+## Phase 1 — MVP
 
 * Lead collection
 * Data validation
@@ -117,64 +160,79 @@ The initial release focuses on identifying prospective students and immigration 
 * Lead scoring
 * Email automation
 
-### Phase 2
+## Phase 2
 
-* Analytics dashboard
+* Dashboard enhancements
+* Analytics
 * Search & filtering
-* CSV/Excel export
-* Configurable validation rules
+* Report generation
+* Configurable qualification rules
 
-### Phase 3
+## Phase 3
 
-* Industry profiles
+* Multi-domain support
 * CRM integrations
-* Team collaboration
 * API support
-* Multi-country expansion
+* Team collaboration
+* Advanced AI recommendations
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
-### Backend
+## Backend
 
 * Python
 * FastAPI
 
-### Database
+## Database
 
 * PostgreSQL / SQLite
 
-### Automation
+## Automation
 
 * Playwright
 * BeautifulSoup
 
-### AI
+## Artificial Intelligence
 
 * Large Language Models (LLMs)
-* NLP-based lead qualification
+* Natural Language Processing (NLP)
 
-### Frontend
+## Frontend
 
 * React
 * Tailwind CSS
 
-### Notifications
+## Notifications
 
 * SMTP Email Service
 
 ---
 
-## 🎯 Vision
+# 🌟 Vision
 
-To build an intelligent Lead Intelligence Platform that enables businesses to focus on meaningful customer relationships instead of spending valuable time filtering poor-quality leads.
+To build an intelligent decision-support platform that enables overseas education consultancies to focus on qualified students instead of manually filtering thousands of low-quality enquiries.
 
-Scoutly aims to become a scalable platform capable of supporting multiple industries through configurable lead qualification profiles while maintaining a single, robust intelligence engine.
+Scoutly aims to improve operational efficiency, increase successful student placements, and strengthen business reputation through intelligent lead qualification and automation.
 
 ---
 
-## 📄 License
+# 🤝 Future Enhancements
+
+* Predictive admission success scoring
+* AI-powered document verification
+* Fraud and inconsistency detection
+* CRM integrations
+* Multi-user collaboration
+* Multi-country education support
+* Interview scheduling
+* Follow-up automation
+* Advanced reporting and business insights
+
+---
+
+# 📄 License
 
 This project is currently under active development.
 
